@@ -6,7 +6,7 @@ I'm a frontend engineer focused on solving problems in education
 through technology. My engineering experience spans web applications,
 financial dashboards, management systems and embedded systems.
 
-## Currently Building — Oasis
+## Currently Working On — Oasis
 
 ![Oasis Tutorial](./oasis-preview.webp)
 
